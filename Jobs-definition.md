@@ -14,6 +14,16 @@ For the example "Alice" user, `tuning` automatically reads (depending on the pla
 [[job]]
 type = "file"
 src = ""
-dest = ""
+path = ""
 state = "link"
+```
+
+### git
+
+```toml
+[[job]]
+type = "git"
+dest = ""
+repo = ""
+version = "master"
 ```
