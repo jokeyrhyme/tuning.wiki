@@ -2,9 +2,9 @@
 
 For the example "Alice" user, `tuning` automatically reads (depending on the platform):
 
-- Linux: /home/alice/.config/tuning/tuning.toml
-- macOS: /Users/Alice/Library/Preferences/tuning/tuning.toml
-- Windows: C:\Users\Alice\AppData\Roaming\tuning\tuning.toml
+- Linux: /home/alice/.config/tuning/main.toml
+- macOS: /Users/Alice/Library/Preferences/tuning/main.toml
+- Windows: C:\Users\Alice\AppData\Roaming\tuning\main.toml
 
 ## jobs
 
