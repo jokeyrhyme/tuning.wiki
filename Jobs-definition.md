@@ -8,7 +8,23 @@ For the example "Alice" user, `tuning` automatically reads (depending on the pla
 
 ## jobs
 
+### command
+
+inspired by: https://docs.ansible.com/ansible/latest/modules/command_module.html#command-module
+
+```toml
+[[job]]
+type = "command"
+argv = [""]
+chdir = ""
+command = ""
+creates = ""
+removes = ""
+```
+
 ### file
+
+inspired by: https://docs.ansible.com/ansible/latest/modules/file_module.html#file-module
 
 ```toml
 [[job]]
@@ -19,6 +35,8 @@ state = "link"
 ```
 
 ### git
+
+inspired by: https://docs.ansible.com/ansible/latest/modules/git_module.html#git-module
 
 ```toml
 [[job]]
