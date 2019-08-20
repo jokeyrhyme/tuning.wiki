@@ -8,6 +8,14 @@ For the example "Alice" user, `tuning` automatically reads (depending on the pla
 
 ## jobs
 
+Jobs of all types can have the following optional fields:
+
+```toml
+[[job]]
+name = ""
+needs = [""]
+```
+
 ### command
 
 inspired by: https://docs.ansible.com/ansible/latest/modules/command_module.html#command-module
